@@ -2,7 +2,7 @@ Welcome to the SepareWorlds-MC wiki!
 
 ## Language Translated:
 
-Translated plugin here: https://crowdin.com/project/separeworlds-mc
+Translated plugin here: 
 
 ---
 
